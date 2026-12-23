@@ -1,8 +1,5 @@
-const startButton = document.querySelector("#start-button");
-const buttonMessage = document.querySelector("#button-message");
-
-startButton.addEventListener("click", () => {
-    buttonMessage.textContent = "Your brighter workday starts here. Thanks for stopping by!";
-    startButton.textContent = "Thanks for visiting";
-    startButton.disabled = true;
+const button = document.getElementById("but");
+const message = document.getElementById("button-message");
+button.addEventListener("click", function() {
+    message.textContent = "Welcome to Daylight! Let's get started.";
 });
